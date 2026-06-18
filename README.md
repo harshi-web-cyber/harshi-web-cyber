@@ -6,25 +6,8 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=C084A8&center=true&vCenter=true&width=600&lines=Self+taught+developer;Building+AI+projects;Always+learning+🌸" />
 </div>
-<!-- SKILLS -->
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-bae6fd?style=for-the-badge&logo=python&logoColor=1e3a5f)
-![OpenCV](https://img.shields.io/badge/OpenCV-bae6fd?style=for-the-badge&logo=opencv&logoColor=1e3a5f)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-bae6fd?style=for-the-badge&logo=google&logoColor=1e3a5f)
-![LLMs](https://img.shields.io/badge/LLMs-bae6fd?style=for-the-badge&logo=openai&logoColor=1e3a5f)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-bae6fd?style=for-the-badge&logo=probot&logoColor=1e3a5f)
-![Prompt Eng](https://img.shields.io/badge/Prompt%20Eng-bae6fd?style=for-the-badge&logo=anthropic&logoColor=1e3a5f)
-![Git](https://img.shields.io/badge/Git-bae6fd?style=for-the-badge&logo=git&logoColor=1e3a5f)
-![GitHub](https://img.shields.io/badge/GitHub-bae6fd?style=for-the-badge&logo=github&logoColor=1e3a5f)
-![Make.com](https://img.shields.io/badge/Make.com-bae6fd?style=for-the-badge&logo=make&logoColor=1e3a5f)
-
-</div>
-
 <br/>
-
 ---
-
 <!-- PROJECTS -->
 🌸 projects
 
