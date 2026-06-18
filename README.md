@@ -7,10 +7,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?color=C084A8&center=true&vCenter=true&width=600&lines=Self+taught+developer;Building+AI+projects;Always+learning+🌸" />
 </div>
 <br/>
----
-<!-- PROJECTS -->
-🌸 projects
-
+<br>
 <table align="center" border="0">
 <tr>
 <td align="center" width="280">
@@ -27,7 +24,7 @@
 </td>
 </tr>
 </table>
-
+</br>
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png">
 <!-- GITHUB STATS -->
  🟩 github
